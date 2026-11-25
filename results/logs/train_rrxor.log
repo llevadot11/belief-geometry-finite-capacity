@@ -1,0 +1,133 @@
+[ckpt] step       0  exact loss 0.69582  excess 1.18e-01  (0s)
+step       0  train loss (ema) 0.6947
+[ckpt] step      10  exact loss 0.69741  excess 1.19e-01  (0s)
+[ckpt] step      21  exact loss 0.69320  excess 1.15e-01  (1s)
+[ckpt] step      43  exact loss 0.68551  excess 1.07e-01  (1s)
+[ckpt] step      89  exact loss 0.64423  excess 6.60e-02  (2s)
+[ckpt] step     184  exact loss 0.64146  excess 6.33e-02  (3s)
+step     250  train loss (ema) 0.6436
+[ckpt] step     381  exact loss 0.64012  excess 6.19e-02  (6s)
+step     500  train loss (ema) 0.6366
+step     750  train loss (ema) 0.6203
+[ckpt] step     788  exact loss 0.61618  excess 3.80e-02  (13s)
+step    1000  train loss (ema) 0.6140
+step    1250  train loss (ema) 0.6079
+step    1500  train loss (ema) 0.6163
+[ckpt] step    1632  exact loss 0.61768  excess 3.95e-02  (26s)
+step    1750  train loss (ema) 0.6109
+step    2000  train loss (ema) 0.6138
+step    2250  train loss (ema) 0.6001
+step    2500  train loss (ema) 0.5972
+step    2750  train loss (ema) 0.5924
+step    3000  train loss (ema) 0.5944
+step    3250  train loss (ema) 0.5948
+[ckpt] step    3379  exact loss 0.59121  excess 1.30e-02  (53s)
+step    3500  train loss (ema) 0.5893
+step    3750  train loss (ema) 0.5882
+step    4000  train loss (ema) 0.5903
+step    4250  train loss (ema) 0.5965
+step    4500  train loss (ema) 0.5910
+step    4750  train loss (ema) 0.5872
+step    5000  train loss (ema) 0.5862
+step    5250  train loss (ema) 0.5854
+step    5500  train loss (ema) 0.5863
+step    5750  train loss (ema) 0.5847
+step    6000  train loss (ema) 0.5848
+step    6250  train loss (ema) 0.5840
+step    6500  train loss (ema) 0.5856
+step    6750  train loss (ema) 0.5838
+[ckpt] step    6997  exact loss 0.58546  excess 7.28e-03  (117s)
+step    7000  train loss (ema) 0.5848
+step    7250  train loss (ema) 0.5841
+step    7500  train loss (ema) 0.5828
+step    7750  train loss (ema) 0.5823
+step    8000  train loss (ema) 0.5894
+step    8250  train loss (ema) 0.5823
+step    8500  train loss (ema) 0.5822
+step    8750  train loss (ema) 0.5822
+step    9000  train loss (ema) 0.5818
+step    9250  train loss (ema) 0.5822
+step    9500  train loss (ema) 0.5819
+step    9750  train loss (ema) 0.5819
+step   10000  train loss (ema) 0.5813
+step   10250  train loss (ema) 0.5820
+step   10500  train loss (ema) 0.5816
+step   10750  train loss (ema) 0.5801
+step   11000  train loss (ema) 0.5810
+step   11250  train loss (ema) 0.5807
+step   11500  train loss (ema) 0.5803
+step   11750  train loss (ema) 0.5822
+step   12000  train loss (ema) 0.5790
+step   12250  train loss (ema) 0.5810
+step   12500  train loss (ema) 0.5808
+step   12750  train loss (ema) 0.5812
+step   13000  train loss (ema) 0.5794
+step   13250  train loss (ema) 0.5802
+step   13500  train loss (ema) 0.5800
+step   13750  train loss (ema) 0.5804
+step   14000  train loss (ema) 0.5805
+step   14250  train loss (ema) 0.5799
+[ckpt] step   14488  exact loss 0.57938  excess 1.20e-03  (259s)
+step   14500  train loss (ema) 0.5787
+step   14750  train loss (ema) 0.5836
+step   15000  train loss (ema) 0.5792
+step   15250  train loss (ema) 0.5799
+step   15500  train loss (ema) 0.5797
+step   15750  train loss (ema) 0.5796
+step   16000  train loss (ema) 0.5795
+step   16250  train loss (ema) 0.5797
+step   16500  train loss (ema) 0.5794
+step   16750  train loss (ema) 0.5789
+step   17000  train loss (ema) 0.5805
+step   17250  train loss (ema) 0.5788
+step   17500  train loss (ema) 0.5793
+step   17750  train loss (ema) 0.5804
+step   18000  train loss (ema) 0.5790
+step   18250  train loss (ema) 0.5793
+step   18500  train loss (ema) 0.5789
+step   18750  train loss (ema) 0.5783
+step   19000  train loss (ema) 0.5795
+step   19250  train loss (ema) 0.5788
+step   19500  train loss (ema) 0.5795
+step   19750  train loss (ema) 0.5790
+step   20000  train loss (ema) 0.5792
+step   20250  train loss (ema) 0.5787
+step   20500  train loss (ema) 0.5787
+step   20750  train loss (ema) 0.5786
+step   21000  train loss (ema) 0.5781
+step   21250  train loss (ema) 0.5794
+step   21500  train loss (ema) 0.5784
+step   21750  train loss (ema) 0.5782
+step   22000  train loss (ema) 0.5790
+step   22250  train loss (ema) 0.5784
+step   22500  train loss (ema) 0.5781
+step   22750  train loss (ema) 0.5791
+step   23000  train loss (ema) 0.5782
+step   23250  train loss (ema) 0.5787
+step   23500  train loss (ema) 0.5788
+step   23750  train loss (ema) 0.5788
+step   24000  train loss (ema) 0.5793
+step   24250  train loss (ema) 0.5782
+step   24500  train loss (ema) 0.5785
+step   24750  train loss (ema) 0.5783
+step   25000  train loss (ema) 0.5783
+step   25250  train loss (ema) 0.5788
+step   25500  train loss (ema) 0.5785
+step   25750  train loss (ema) 0.5786
+step   26000  train loss (ema) 0.5782
+step   26250  train loss (ema) 0.5784
+step   26500  train loss (ema) 0.5781
+step   26750  train loss (ema) 0.5788
+step   27000  train loss (ema) 0.5785
+step   27250  train loss (ema) 0.5789
+step   27500  train loss (ema) 0.5789
+step   27750  train loss (ema) 0.5785
+step   28000  train loss (ema) 0.5779
+step   28250  train loss (ema) 0.5783
+step   28500  train loss (ema) 0.5783
+step   28750  train loss (ema) 0.5788
+step   29000  train loss (ema) 0.5784
+step   29250  train loss (ema) 0.5784
+step   29500  train loss (ema) 0.5783
+step   29750  train loss (ema) 0.5782
+[ckpt] step   30000  exact loss 0.57829  excess 1.01e-04  (843s)

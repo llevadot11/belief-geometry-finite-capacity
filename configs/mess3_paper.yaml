@@ -1,0 +1,9 @@
+# Mess3 with the exact parameters of Shai et al. (2024), paper architecture.
+process: {name: mess3, x: 0.05, alpha: 0.85}
+model: {n_ctx: 10, d_model: 64, n_layers: 4, n_heads: 1, d_head: 8, d_mlp: 256}
+steps: 30000
+batch_size: 64
+optimizer: adam
+lr: 0.001
+seed: 0
+out_dir: runs/mess3_paper

@@ -1,0 +1,28 @@
+[project]
+name = "beliefgeo"
+version = "0.1.0"
+description = "Belief-state geometry in transformers under finite capacity: a replication and extension of Shai et al. (2024)."
+readme = "README.md"
+authors = [{ name = "Jordi Llevadot Sesmilo" }]
+license = { text = "MIT" }
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "torch==2.2.2",      # last release with macOS x86_64 wheels
+    "numpy>=1.26,<2",    # torch 2.2 is built against NumPy 1.x
+    "matplotlib>=3.8",
+    "pyyaml>=6.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/beliefgeo"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: end-to-end runs of the training/analysis scripts (~2 min)"]
