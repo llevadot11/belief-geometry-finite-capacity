@@ -1,5 +1,7 @@
 # Belief-state geometry under finite capacity
 
+*I came across Shai et al.'s paper and was struck by one idea: a network trained only to predict the next token ends up drawing a fractal of its own uncertainty. I decided to learn interpretability the hard way: rebuild that result from scratch, see it with my own eyes, and then push one step past it by asking what breaks when the network is too small to draw the fractal perfectly.*
+
 This repository replicates **Shai et al. (2024), *Transformers represent belief state geometry in their residual stream*** ([arXiv:2405.15943](https://arxiv.org/abs/2405.15943)) from scratch. It then asks a follow-up question: **when a transformer is too small to represent the belief fractal exactly, what does it lose?** A short theory section explains the answer.
 
 All quantities that can be computed exactly are computed exactly. Every length-10 sequence is enumerated (3¹⁰ = 59,049 for Mess3; 2¹⁰ for RRXOR, of which 436 have non-zero probability), together with:
